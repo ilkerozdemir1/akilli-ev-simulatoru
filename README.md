@@ -61,3 +61,5 @@ dotnet run --project Hafta1     # önceki haftalar için Hafta1, Hafta2, Hafta3
 1. Lambayı aç, parlaklığı %70 yap → 2. Klimayı aç, 22 °C yap → 3. Klimaya 35 gir (reddedilmeli, 22 kalmalı) →
 4. Lambayı kapat/aç (%70 kalmalı) → 5. Evden Çıkış senaryosunu çalıştır → 6. Lambalar/klimalar kapalı,
 güvenlik açık mı kontrol et → 7. İşlem geçmişini göster → 8. Programı kapatıp aç, kayıtlar duruyor mu kontrol et.
+
+> Hafta 3 README sorularının cevapları için bkz. [Hafta3/README.md](Hafta3/README.md)
